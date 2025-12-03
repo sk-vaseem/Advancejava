@@ -4,14 +4,78 @@
 
 <web-app>
   <display-name>Archetype Created Web Application</display-name>
+  <filter>
+  	<filter-name>Filter1</filter-name>
+  	<display-name>Filter1</display-name>
+  	<description></description>
+  	<filter-class>advancejava.Filter1</filter-class>
+  </filter>
+  <filter>
+  	<filter-name>Filter2</filter-name>
+  	<display-name>Filter2</display-name>
+  	<description></description>
+  	<filter-class>advancejava.Filter1</filter-class>
+  </filter>
+  <filter-mapping>
+  	<filter-name>Filter1</filter-name>
+  	<url-pattern>/Filter1</url-pattern>
+  </filter-mapping>
+  <filter-mapping>
+  	<filter-name>Filter2</filter-name>
+  	<url-pattern>/Filter1</url-pattern>
+  </filter-mapping>
+  <filter-mapping>
+  	<filter-name>Filter2</filter-name>
+  	<servlet-name>CookieServlet</servlet-name>
+  </filter-mapping>
   <servlet>
   	<servlet-name>Addtonum</servlet-name>
   	<display-name>Addtonum</display-name>
   	<description></description>
   	<servlet-class>advancejava.Addtonum</servlet-class>
   </servlet>
+  <servlet>
+  	<servlet-name>Addcontroller</servlet-name>
+  	<display-name>Addcontroller</display-name>
+  	<description></description>
+  	<servlet-class>advancejava1.Addcontroller</servlet-class>
+  </servlet>
+  <servlet>
+  	<servlet-name>Studentcontroller</servlet-name>
+  	<display-name>Studentcontroller</display-name>
+  	<description></description>
+  	<servlet-class>studentdetails.Studentcontroller</servlet-class>
+  </servlet>
+  <servlet>
+  	<servlet-name>Sessionservlet</servlet-name>
+  	<display-name>Sessionservlet</display-name>
+  	<description></description>
+  	<servlet-class>advancejava.Sessionservlet</servlet-class>
+  </servlet>
+  <servlet>
+  	<servlet-name>CookieServlet</servlet-name>
+  	<display-name>CookieServlet</display-name>
+  	<description></description>
+  	<servlet-class>advancejava.CookieServlet</servlet-class>
+  </servlet>
   <servlet-mapping>
   	<servlet-name>Addtonum</servlet-name>
   	<url-pattern>/Addtonum</url-pattern>
+  </servlet-mapping>
+  <servlet-mapping>
+  	<servlet-name>Addcontroller</servlet-name>
+  	<url-pattern>/Addcontroller</url-pattern>
+  </servlet-mapping>
+  <servlet-mapping>
+  	<servlet-name>Studentcontroller</servlet-name>
+  	<url-pattern>/Studentcontroller</url-pattern>
+  </servlet-mapping>
+  <servlet-mapping>
+  	<servlet-name>Sessionservlet</servlet-name>
+  	<url-pattern>/Sessionservlet</url-pattern>
+  </servlet-mapping>
+  <servlet-mapping>
+  	<servlet-name>CookieServlet</servlet-name>
+  	<url-pattern>/CookieServlet</url-pattern>
   </servlet-mapping>
 </web-app>
