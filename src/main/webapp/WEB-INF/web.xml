@@ -64,13 +64,13 @@
   	<description></description>
   	<servlet-class>loginform.LoginServlet</servlet-class>
   </servlet>
-  <servlet>
+ <servlet>
   	<servlet-name>AsynchronousServlet</servlet-name>
   	<display-name>AsynchronousServlet</display-name>
   	<description></description>
   	<servlet-class>loginform.AsynchronousServlet</servlet-class>
   	<async-supported>true</async-supported>
-  </servlet>
+  </servlet> 
   <servlet-mapping>
   	<servlet-name>Addtonum</servlet-name>
   	<url-pattern>/Addtonum</url-pattern>
