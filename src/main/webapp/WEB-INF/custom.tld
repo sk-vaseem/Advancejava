@@ -14,7 +14,17 @@
 <name>welcome</name>  
 <tag-class>advancejava.Welcome</tag-class>  
 <body-content></body-content>
-</tag>  
+</tag> 
+<tag>  
+<name>LoginForm</name>  
+<tag-class>loginform.LoginForm</tag-class>  
+<body-content></body-content>
+</tag>
+ <tag>  
+<name>BodyForm</name>  
+<tag-class>loginform.ConvertToUpper</tag-class>  
+</tag>
+ 
 <tag>  
 <name>slist</name>  
 <tag-class>studentdetails.StudentReport</tag-class>  
